@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #FAFAFA;
+  --surface: #FFFFFF;
+  --surface-muted: #F2F3F5;
+  --border-subtle: #E4E6EA;
+  --ink: #141518;
+  --ink-secondary: #5A5F69;
+  --ink-muted: #767C87;
+
+  /* Active festival accent tokens (default: newyear) */
+  --festival-accent: #164E3B;
+  --festival-accent-hover: #113D2E;
+  --festival-accent-soft: #ECF3F0;
+  --festival-ornament: #B4843E;
+  --festival-banner-bg: #164E3B;
+  --festival-banner-fg: #FFFFFF;
+
+  --font-display: 'Outfit', 'IBM Plex Sans Thai', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Thai', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+[data-festival="songkran"] {
+  --festival-accent: #0E6BA8;
+  --festival-accent-hover: #0B5587;
+  --festival-accent-soft: #ECF4FA;
+  --festival-ornament: #3898C9;
+  --festival-banner-bg: #0E6BA8;
+  --festival-banner-fg: #FFFFFF;
+}
+
+[data-festival="loykrathong"] {
+  --festival-accent: #23315C;
+  --festival-accent-hover: #1A2547;
+  --festival-accent-soft: #EEF0F6;
+  --festival-ornament: #C87D20;
+  --festival-banner-bg: #23315C;
+  --festival-banner-fg: #FFFFFF;
+}
+
+[data-festival="halloween"] {
+  --festival-accent: #A94425;
+  --festival-accent-hover: #8B361C;
+  --festival-accent-soft: #F8EFEA;
+  --festival-ornament: #322A28;
+  --festival-banner-bg: #1F1B1A;
+  --festival-banner-fg: #FAFAFA;
+}
+
+[data-festival="standard"] {
+  --festival-accent: #141518;
+  --festival-accent-hover: #2A2D34;
+  --festival-accent-soft: #F2F3F5;
+  --festival-ornament: #5A5F69;
+  --festival-banner-bg: #141518;
+  --festival-banner-fg: #FFFFFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--canvas);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

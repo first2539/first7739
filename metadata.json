@@ -1,0 +1,6 @@
+{
+  "name": "Volta — ร้านอุปกรณ์อิเล็กทรอนิกส์",
+  "description": "ร้านค้าอุปกรณ์อิเล็กทรอนิกส์ออนไลน์พร้อมตัวเลือกสีสินค้า ระบบตะกร้า สมาชิก ยืนยันตัวตน และธีมภาพประกอบตกแต่งตามเทศกาล",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
